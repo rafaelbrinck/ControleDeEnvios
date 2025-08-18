@@ -1,4 +1,5 @@
-﻿using Supabase.Postgrest.Attributes;
+﻿using ControleEnvios.Dtos;
+using Supabase.Postgrest.Attributes;
 using Supabase.Postgrest.Models;
 
 namespace ControleEnvios.Modals
@@ -21,5 +22,12 @@ namespace ControleEnvios.Modals
         [Column("peso")]
         public decimal Peso { get; set; }
 
+
+        public void UpdateDados(ProdutoCreatedDto dto)
+        {
+            Nome = dto.Nome;
+            Valor = dto.Valor;
+            Peso = dto.Peso;
+        }
     }
 }

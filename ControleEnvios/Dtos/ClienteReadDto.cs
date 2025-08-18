@@ -7,6 +7,8 @@ namespace ControleEnvios.Dtos
         public new int Id { get; set; }
         public DateTime DataCriacao { get; set; }
 
+        public ClienteReadDto() { }
+
         public ClienteReadDto(Cliente cliente)
         {
             Id = cliente.Id;

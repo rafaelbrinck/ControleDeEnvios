@@ -7,6 +7,7 @@ namespace ControleEnvios.Dtos
         public int Id { get; set; }
         public DateTime CreatedAt { get; set; }
 
+        public ProdutoReadDto() { }
         public ProdutoReadDto(Produto produto)
         {
             Id = produto.Id;
